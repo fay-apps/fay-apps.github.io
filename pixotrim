@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>F.A.Y — PixoTrim</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #111; }
+    h1 { margin-bottom: 4px; }
+    .muted { color: #555; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 20px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <h1>F.A.Y</h1>
+  <p class="muted">Bağımsız uygulama geliştiricisi • PixoTrim (com.fay.pixora)</p>
+
+  <div class="card">
+    <h2>PixoTrim</h2>
+    <p>Türkçe, İngilizce ve İspanyolca destekli, hızlı görsel sıkıştırma aracı.</p>
+  </div>
+
+  <div class="card" id="privacy">
+    <h2>Gizlilik Politikası</h2>
+    <p>PixoTrim görsel sıkıştırma işlemini cihazınızda yapar; dosyalarınız sunucularımıza yüklenmez. Reklam doğrulaması için <code>app-ads.txt</code> dosyası yayımlanır.</p>
+  </div>
+
+  <div class="card" id="contact">
+    <h2>İletişim</h2>
+    <p>Destek için Google Play mağaza sayfasındaki geliştirici iletişim kanallarını kullanabilirsiniz.</p>
+  </div>
+</body>
+</html>
